@@ -17,7 +17,7 @@ Nota: recorrer las celdas en orden ya que generan la carpeta de resultados e ini
 - funciones_inferencia.py (contiene la configuracion y seteo)
 
 ### informes
-- Posible-respuesta-sugerencias.pdf
+- Posible-respuesta.pdf
 
 ### Grafo Causal (DAG)
 - DAG.png
